@@ -71,6 +71,6 @@ Rscript scripts/03_meth-pheno_ass.R \
 ```
 ### Output
 The script generates:
--Beta regression association results (.csv/.xlsx)
--Limma association results (.csv/.xlsx)
--Generated plots and figures
+- Beta regression association results (.csv/.xlsx)
+- Limma association results (.csv/.xlsx)
+- Generated plots and figures
